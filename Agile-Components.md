@@ -1,6 +1,6 @@
 # Sprint planning:
 
-# Sprint backlog 1:
+# Sprint backlog:
 
 For this sprint, we hope to create the barebones content of our page and hopefully begin working on improving the user experience.  These tasks include:
 - 
