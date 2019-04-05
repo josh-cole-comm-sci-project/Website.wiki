@@ -1,6 +1,9 @@
 # Sprint planning:
 
-# Sprint backlog:
+# Sprint backlog 1:
+
+For this sprint, we hope to create the barebones content of our page and hopefully begin working on improving the user experience.  These tasks include:
+- 
 
 ## User stories:
 
@@ -14,6 +17,6 @@
 
 #5: As a regular social media user, I need an easy to understand webpage with components like well-spaced content so I can read information clearly, simple but pleasing colours to make the website pleasing to look, or just a smooth scrolling feed, all so that I can spend lots of time on this site 
 
-#6: As a young child with a short attention span, I want bright colours and cool animations in order to keep this website interesting for longer periods of time, allowing me to spend more enjoyable time on this page.  Simple ideas like colours that “pop”, interesting effects such as hover or disappearing content and a vibrant background image will make me want to spend more time on this page
+#6: As a young child with a short attention span, I want bright colours and cool animations in order to keep this website interesting for longer periods of time, allowing me to spend more enjoyable time on this page.  Simple ideas like colours that “pop”, interesting effects such as when you hover over an object or disappearing content, and a vibrant background image will make me want to spend more time on this page
 
 #7: As a bored child, I need audio like sound effects so that my experience using the site will be more enjoyable.  These short sound effects could be very simple such as a sound when I post an image to my page or when someone likes or comments on my post, just to keep me a little more invested in the page
