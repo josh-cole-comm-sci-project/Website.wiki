@@ -2,9 +2,6 @@
 
 # Sprint backlog:
 
-For this sprint, we hope to create the barebones content of our page and hopefully begin working on improving the user experience.  These tasks include:
-- 
-
 ## User stories:
 
 #1: As an Adult, I want a report button so that there is no inappropriate content. I don't want my son/daughter to be introduced to topics that he/she does not know and/or are inappropriate for their age. This would include adding a way to add an age restriction/preference to images so that only certain ages can view it and won't be possible for my child to see.
