@@ -2,6 +2,11 @@
 
 # Sprint backlog:
 
+#1: Post pictures
+#2: Color scheme and good page layout (well-spaced, animations,...)
+#3: Profile (info, photo...)
+#4: Sound effects
+
 ## User stories:
 
 #1: As an Adult, I want a report button so that there is no inappropriate content. I don't want my son/daughter to be introduced to topics that he/she does not know and/or are inappropriate for their age. This would include adding a way to add an age restriction/preference to images so that only certain ages can view it and won't be possible for my child to see.
