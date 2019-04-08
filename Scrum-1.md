@@ -1,7 +1,7 @@
 ## Scrum 1:
 
 Photo of standup:
-![](https://postimg.cc/21SyVZLs)
+![](https://i.postimg.cc/cLQnk7xL/IMG-1545.jpg)
 
 Objectives: 
 - Assign tasks/jobs to each member of the group, detailing their potential duties throughout the project
