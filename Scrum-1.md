@@ -3,6 +3,9 @@
 Photo of standup:
 ![](https://i.postimg.cc/cLQnk7xL/IMG-1545.jpg)
 
+Photo of whiteboard brainstorm:
+![](https://i.postimg.cc/KjWGmYbY/IMG-1546.jpg)
+
 Objectives: 
 - Assign tasks/jobs to each member of the group, detailing their potential duties throughout the project
 - Begin progress on the site, copy Mr.Hoel's code and begin to edit and understand it's components
