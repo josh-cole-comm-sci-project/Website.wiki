@@ -1,10 +1,13 @@
 # Sprint planning:
 
-# Sprint backlog:
+## Sprint backlog:
 
 #1: Post pictures
+
 #2: Color scheme and good page layout (well-spaced, animations,...)
+
 #3: Profile (info, photo...)
+
 #4: Sound effects
 
 ## User stories:
