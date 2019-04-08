@@ -9,11 +9,10 @@ Photo of whiteboard brainstorm:
 Objectives: 
 - Assign tasks/jobs to each member of the group, detailing their potential duties throughout the project
 - Begin progress on the site, copy Mr.Hoel's code and begin to edit and understand it's components
-- Begin work on presentation, make it aesthetically pleasing, also commence the construction of the burndown chart, and wiki content.
+- Decide if we intend to use a presentation to portray information (efficient but a bit of extra work)
 - Create a burndown chart and share with other group members
-- Within wiki content, document the events during the scrum, and what is discussed.
-- Work on testing/fixing bugs once parts of the game have been completed, troubleshoot.
-- Record the progress of each Scrum in the Wiki.
+- Document the events during the scrum, a photo of our standup meeting and our brainstorm
+- Test basic elements of site up to this point (photo upload, etc)
 
 Who Does What?
 
