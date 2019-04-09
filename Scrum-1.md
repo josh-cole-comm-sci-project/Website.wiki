@@ -9,7 +9,7 @@ Photo of whiteboard brainstorm:
 Objectives: 
 - Assign tasks/jobs to each member of the group, detailing their potential duties throughout the project
 - Begin progress on the site, copy Mr.Hoel's code and begin to edit and understand it's components
-- Decide if we intend to use a presentation to portray information (efficient but a bit of extra work)
+- Decide if we intend to use a presentation to portray information (efficient but a bit of extra work that we must allow for, as well as assign someone to work on it)
 - Create a burndown chart and share with other group members
 - Document the events during the scrum, take a photo of our standup meeting and our brainstorm
 - Test basic elements of site up to this point (photo upload, etc)
