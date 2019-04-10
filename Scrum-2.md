@@ -1,8 +1,9 @@
 Scrum 2:
 
 Photo of standup: 
-<img src = https://i.postimg.cc/3xkPR8Th/DSCF9256.jpg>
+![](https://i.postimg.cc/k5g19bf8/IMG-1554.jpg)
 
+Phot
 Review Progress:
 - Reid has been working incessantly on the game, experimenting with javascript and learning through w3schools on how to code a successful and enjoyable program. 
 - The wiki has been updated, including information about the last scrum, and sprint planning. 
@@ -10,6 +11,7 @@ Review Progress:
 - The presentation has a fantastic theme, a great name, logo, and relevant information is now being added to slides. Hayden and Andrew's hard work is appreciated.
 - Work has been done on alternate aspects of the game, more specifically the HTML and CSS components. A start screen has been added, and an appropriate background image is now present.
 - Roles have been assigned, user stories are now being worked on, and as previously stated, and the Github organization and repo have been made. 
+- Working tirelessly between our last class and this one, Cole managed to add a brilliant hover effect over our profile tab in the nav bar.  
 
 Blocking Issues:
 - Currently, there are no issues keeping us from further advancing the code
