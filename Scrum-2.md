@@ -3,7 +3,9 @@ Scrum 2:
 Photo of standup: 
 ![](https://i.postimg.cc/k5g19bf8/IMG-1554.jpg)
 
-Phot
+Photo of whiteboard brainstorm:
+![](https://i.postimg.cc/T1Vqndtf/IMG-1553.jpg)
+
 Review Progress:
 - Reid has been working incessantly on the game, experimenting with javascript and learning through w3schools on how to code a successful and enjoyable program. 
 - The wiki has been updated, including information about the last scrum, and sprint planning. 
