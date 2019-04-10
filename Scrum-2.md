@@ -7,26 +7,23 @@ Photo of whiteboard brainstorm:
 ![](https://i.postimg.cc/T1Vqndtf/IMG-1553.jpg)
 
 Review Progress:
-- Reid has been working incessantly on the game, experimenting with javascript and learning through w3schools on how to code a successful and enjoyable program. 
-- The wiki has been updated, including information about the last scrum, and sprint planning. 
-- Burndown chart is constantly being added to, and many user stories have been completed, as shown on the burndown chart.
-- The presentation has a fantastic theme, a great name, logo, and relevant information is now being added to slides. Hayden and Andrew's hard work is appreciated.
-- Work has been done on alternate aspects of the game, more specifically the HTML and CSS components. A start screen has been added, and an appropriate background image is now present.
-- Roles have been assigned, user stories are now being worked on, and as previously stated, and the Github organization and repo have been made. 
-- Working tirelessly between our last class and this one, Cole managed to add a brilliant hover effect over our profile tab in the nav bar.  
+- Scrum 1 in the wiki was updated as well as 
+- Burndown chart was updated as user stories have been completed
+- Group members decided that a slideshow would be a clear, efficient way to document progress for the final presentation and therefore we will make one, although it will towards the end of the SDLC process 
+- The colour scheme of the site was modified, although a final decision of this caliber cannot be rushed and therefore has yet to be made
+- Working tirelessly between our last class and this one, Cole managed to add a brilliant hover effect over our profile tab in the nav bar
 
 Blocking Issues:
 - While attempting to change the layout of the page by moving the text box to the right of the screen, we realized that tweets no longer appeared when typed
 - This issue must be fixed before Cole can continue innovating the code
 
-
-
 Objectives: 
-- Continue working on the wiki, updating the progress and work we've done since the last scrum, go over the daily objectives, and finally clearing up everyone's jobs after the scrum. 
-- 
-- Update the burndown chart, crossing off the user stories that have been completed. 
-- Keep working on the CSS and HTML side of the game, background images, different components, menu screen.
-- Begin testing for bugs and start the troubleshooting stage, making sure it works properly.
+- Continue working on the wiki, updating progress made since the last scrum as well as objectives and roles for this one
+- Update the burndown chart and upload a photo to the wiki 
+- Continue working on the colour scheme of the page - This plays a large factor in the overall look of the site
+- Experiment with new fonts and font colours
+- Work on an "About Us" page as part of the nav bar - Will contain contact numbers and emails of the developers
+- Work on Textera, making it look better in appearance and hopefully, improving the overall aesthetics of the site
 
 Who Does What?
 
