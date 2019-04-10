@@ -6,6 +6,9 @@ Photo of standup:
 Photo of whiteboard brainstorm:
 ![](https://i.postimg.cc/KjWGmYbY/IMG-1546.jpg)
 
+Burndown chart update:
+![](https://i.postimg.cc/fLMnQL10/Screen-Shot-2019-04-10-at-3-15-08-PM.png)
+
 Objectives: 
 - Assign tasks/jobs to each member of the group, detailing their potential duties throughout the project
 - Begin progress on the site, copy Mr.Hoel's code and begin to edit and understand it's components
