@@ -16,7 +16,9 @@ Review Progress:
 - Working tirelessly between our last class and this one, Cole managed to add a brilliant hover effect over our profile tab in the nav bar.  
 
 Blocking Issues:
-- Currently, there are no issues keeping us from further advancing the code
+- While attempting to change the layout of the page by moving the text box to the right of the screen, we realized that tweets no longer appeared when typed
+- This issue must be fixed before Cole can continue innovating the code
+
 
 
 Objectives: 
