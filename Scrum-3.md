@@ -9,7 +9,9 @@ Burndown chart update:
 
 Review Progress:
 
-- 
+- The burndown chart was updated for the last scrum
+- About us page button was created although no work has been done on the page
+- Wiki was updated for the last scrum
 
 Blocking Issues:
 
@@ -26,6 +28,6 @@ Objectives:
 
 Who Did What during this scrum?
 
-Cole: 
+Cole:  Needless to say, the standup meeting was productive and immediately after Cole attempted to tackle one of the most integral parts of our proposed site, the feedback/rating system on photos.  First, Cole created a number of functions titled "Rate1", "Rate2", "Rate3", "Rate4".  This allowed him to create a button that when clicked gave a generic comment in the tweet box, after which the user could just click tweet give their feedback.  The next step is to create buttons, each with a different feedback comment that when clicked would make this text appear in the text box and ready to tweet.  
 
-Josh: 
+Josh: Leading
