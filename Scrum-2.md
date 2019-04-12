@@ -8,21 +8,22 @@ Photo of whiteboard brainstorm:
 
 Review Progress:
 
-- Scrum 1 in the wiki was updated as well as 
-- Burndown chart was updated as user stories have been completed
-- Group members decided that a slideshow would be a clear, efficient way to document progress for the final presentation and therefore we will make one, although it will towards the end of the SDLC process 
+- Scrum 1 in the wiki was updated 
+- Burndown chart was updated as user stories have been completed during and since the last scrum
+- Group members decided that a slideshow would be a clear, efficient way to document progress for the final presentation and therefore we will make one, although it will towards the end of the SDLC process (for later scrums)
 - The colour scheme of the site was modified, although a final decision of this caliber cannot be rushed and therefore has yet to be made
-- Working tirelessly between our last class and this one, Cole managed to add a brilliant hover effect over our profile tab in the nav bar
+- Working tirelessly between our last class and this one, Cole managed to add a brilliant hover effect over our profile tab in the nav bar that created a box, within which was a larger profile picture and the email address of the profile
 
 Blocking Issues:
 
 - While attempting to change the layout of the page by moving the text box to the right of the screen, we realized that tweets no longer appeared when typed
 - This issue must be fixed before Cole can continue innovating the code
+- *Note* This was resolved by the end of class but took some time out of our period to fix
 
 Objectives: 
 
 - Continue working on the wiki, updating progress made since the last scrum as well as objectives and roles for this one
-- Update the burndown chart and upload a photo to the wiki 
+- Update the burndown chart and upload a photo to the wiki
 - Continue working on the colour scheme of the page - This plays a large factor in the overall look of the site
 - Experiment with new fonts and font colours
 - Work on an "About Us" page as part of the nav bar - Will contain contact numbers and emails of the developers
@@ -30,12 +31,6 @@ Objectives:
 
 Who Did What during this scrum?
 
-Andrew: Assigned to further his progress on the presentation and continue helping Reid by testing for bugs, and help with fixing critical errors. The presentation is coming along well but definitely needs improvement and more time must be spent on it. He tests for bugs reports them to our front-end programmer and contributes to the well-oiled machine that is our group.
+Cole: After our productive standup meeting, Cole tackled a tough task of completely editing the layout of our site.  He set out to accomplish this by moving the text box where tweets are typed to the right of the screen instead of the left where it was in the default code.  Although this created a blocking issue (mentioned above), Cole endured the pain and the end result was a very creative, unique page layout.  Additionally, Cole worked once again on the colour scheme and in the dying seconds of the period managed to create a very appealing red, white and black page.  
 
-Hayden: Was absent this class, but has been contacted, and will be tasked with finishing up the burndown chart, helping Josh by adding content to the presentation, and will also research any additional features that could be added to our game. 
-
-Josh: Responsible for the HTML, CSS, and presentation, Josh will maintain his progress on the creation of the start/instruction screen and add more CSS components that will exemplify his hard-work and dedication. His work with the presentation, more specifically the content, is extremely appreciated, and he will progress further on the HTML and CSS side of our project, allowing Andrew and Hayden to focus solely on the presentation.
-
-Reid: Has put a noticeable amount of effort into our game, and works to enhance its many features. The button method has been replaced with an on-screen click, and he will commit more time and effort to add more features mentioned in the sprint backlog. He will continue to code, develop, and test our game, and also use his time to complete productive work on the presentation and burndown chart. Reid will continue to take steps forward and has been essential to our group thus far.
-
-Nick: Has been tasked with updating and finalizing the wiki, inserting the information gathered from each scrum, and provides a clear plan for each work period, a summary of our progress, and any issues. He also is the head tester of the game and works closely with Reid to ensure that critical errors are solved.
+Josh: Performing his vital role as scrum master, Josh led the standup meeting of the scrum, a gateway into a very productive class.  After this discussion, Josh set out to begin updating our wiki beginning with the burndown chart, an update of our completed user stories.  Following this, he uploaded the photos of our standup meeting and brainstorm, listed all the progress made since the last scrum and detailed what was done in scrum 2.  As product owner, Josh also provided "big picture" input on Cole's proposals on the site.
