@@ -1,5 +1,3 @@
-## Scrum 1:
-
 Photo of standup:
 ![](https://i.postimg.cc/cLQnk7xL/IMG-1545.jpg)
 
