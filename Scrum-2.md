@@ -1,5 +1,3 @@
-Scrum 2:
-
 Photo of standup: 
 ![](https://i.postimg.cc/k5g19bf8/IMG-1554.jpg)
 
