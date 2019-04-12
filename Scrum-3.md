@@ -1,8 +1,26 @@
 Photo of standup:
-g
+
 
 Photo of whiteboard brainstorm:
-g
+
 
 Burndown chart update:
-g
+
+
+Review Progress:
+
+- 
+
+Blocking Issues:
+
+- 
+
+Objectives: 
+
+- 
+
+Who Did What during this scrum?
+
+Cole: 
+
+Josh: 
