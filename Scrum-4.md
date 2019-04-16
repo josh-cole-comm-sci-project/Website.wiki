@@ -1,11 +1,11 @@
 Photo of standup:
-![](https://i.postimg.cc/3xJQM7rd/IMG-1560.jpg)
+![](https://i.postimg.cc/dVWZXPQ8/IMG-1609.jpg)
 
 Photo of whiteboard brainstorm:
-![](https://i.postimg.cc/NfszF43n/IMG-1557.jpg)
+![](https://i.postimg.cc/3JVPZWmp/IMG-1610.jpg)
 
 Burndown chart update:
-![](https://i.postimg.cc/9F6GbjMz/Screen-Shot-2019-04-16-at-1-23-34-PM.png)
+
 
 Review Progress:
 
