@@ -9,8 +9,7 @@ Burndown chart update:
 
 Review Progress:
 
-- The burndown chart was updated for the last scrum
-- About us page button was created although no work has been done on the page
+- The burndown chart was updated for our last scrum, now posted in the Scrum 3 wiki
 - Wiki was updated for the last scrum
 
 Blocking Issues:
@@ -20,11 +19,11 @@ Blocking Issues:
 
 Objectives: 
 
-- Update wiki, detailing progress made since last scrum as well as what will happen in this one
-- Begin work on an "About us" page on the site, containing info about the creators of the site (group members)
-- Rating/feedback system for photos - Our site will contain a system where feedback is given by selecting one of the ratings, hopefully, we will be able to make so these ratings will be based preferences of the person who posted the photo giving information like the type of photo (Travel, sports..) and how they feel about the photo (happy, sad)
-- Creating spaces between tweets so that it isn't just one block but a series of smaller ones, each one containing a tweet made
-- Update burndown chart, detailing the completion of user stories
+- Update wiki - Including progress, burndown chart update, photos of standup and brainstorm
+- Rating/feedback system for photos will still be worked on to eventually get to our intended functionality of it
+- Perhaps begin work on about us site even though this short period doesn't give much time
+- Continue working on spaces between tweets
+- Work on nav bar - Cole suggested a drop down one that will improve the user experience of our site
 
 Who Did What during this scrum?
 
