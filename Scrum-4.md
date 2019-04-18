@@ -11,11 +11,13 @@ Review Progress:
 
 - The burndown chart was updated for our last scrum, now posted in the Scrum 3 wiki
 - Wiki was updated for the last scrum
+- Rating system was improved slightly although still lots of work to be done
 
 Blocking Issues:
 
 - The rating system is turning out to be tougher than expected, holding up progress on other parts of the code
 - This is a main component of our proposed site and therefore warrants this extended time we are spending on it
+- When tweets are made a space is made above them as well, just makes the layout look a bit worse
 
 Objectives: 
 
@@ -27,6 +29,6 @@ Objectives:
 
 Who Did What during this scrum?
 
-Cole:  Needless to say, the standup meeting was productive and immediately after Cole attempted to tackle one of the most integral parts of our proposed site, the feedback/rating system on photos.  First, Cole created a number of functions titled "Rate1", "Rate2", "Rate3", "Rate4".  This allowed him to create a button that when clicked gave a generic comment in the tweet box, after which the user could just click tweet give their feedback.  The next step is to create buttons, each with a different feedback comment that when clicked would make this text appear in the text box and ready to tweet.  
+Cole:  After giving his input during the daily standup meeting, Cole set out to work on the rating system.  The first thing he attempted to do was endure that you could only rate photos in your feed and not tweets.  He accomplished this by making the program check if a photo is posted and if so the user has the ability to click the rate button.  A pre-made tweet (That's so cool!) will then appear in the textbox so you can simply press submit to give your feedback.  Additionally, Cole worked on the aesthetics of the nav bar (red hover feature, spacing between buttons,...) however, didn't have time to get to the drop-down feature.
 
-Josh: Leading the scrum meeting was only the start of Josh's productive class.  Firstly, Josh updated the burndown chart of the last scrum, ensuring that all progress in this sprint in terms of completion of user stories is well documented.  Following this, the photos of the standup and brainstorm were once again uploaded to the "Scrum 3" wiki page and objectives were written out.  Giving input on the rating system, Josh was able to endure that the development process remained useful and applicable to our final site.
+Josh: In very similar fashion to previous scrums, the day began with a helpful standup meeting, outlining the objectives of the day.  Next, Josh began to read through our wiki from the previous period to ensure that all progress since last class would be well documented in this classes' wiki page.  Following this, the photos of the standup were added to our wiki.  Beyond his role of updating the wiki, Josh attempted to fulfill his role as product owner by giving his feedback on the rating system as well as making suggestions about the "About" page, although this will only be worked on after the rating system is working to the degree that we hope it will
