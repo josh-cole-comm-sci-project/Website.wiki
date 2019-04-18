@@ -9,21 +9,19 @@ Burndown chart update:
 
 Review Progress:
 
-- The burndown chart was updated for the last scrum
-- About us page button was created although no work has been done on the page
-- Wiki was updated for the last scrum
+- One of the blocking issues (space above tweets) was fixed since last class
+- Wiki and burndown chart were both updated
 
 Blocking Issues:
 
-- The rating system is turning out to be tougher than expected, holding up progress on other parts of the code
-- This is a main component of our proposed site and therefore warrants this extended time we are spending on it
+- None although progress on the rating system is slower than hoped, holding up other components of the site
 
 Objectives: 
 
-- Update wiki, detailing progress made since last scrum as well as what will happen in this one
-- Begin work on an "About us" page on the site, containing info about the creators of the site (group members)
-- Rating/feedback system for photos - Our site will contain a system where feedback is given by selecting one of the ratings, hopefully, we will be able to make so these ratings will be based preferences of the person who posted the photo giving information like the type of photo (Travel, sports..) and how they feel about the photo (happy, sad)
-- Creating spaces between tweets so that it isn't just one block but a series of smaller ones, each one containing a tweet made
+- Update wiki for Scrum 5 (photos, objectives, blocking issues, who did what)
+- Continue work on rating/feedback system for photos
+- Creating spaces between tweets so that it isn't just one block but a series of smaller ones, each one containing a tweet made by the user
+- About us page
 - Update burndown chart, detailing the completion of user stories
 
 Who Did What during this scrum?
