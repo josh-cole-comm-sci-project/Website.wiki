@@ -22,10 +22,10 @@ Objectives:
 - Continue work on rating/feedback system for photos
 - Creating spaces between tweets so that it isn't just one block but a series of smaller ones, each one containing a tweet made by the user
 - About us page
-- Update burndown chart, detailing the completion of user stories
+- Update burndown chart
 
 Who Did What during this scrum?
 
-Cole:  Needless to say, the standup meeting was productive and immediately after Cole attempted to tackle one of the most integral parts of our proposed site, the feedback/rating system on photos.  First, Cole created a number of functions titled "Rate1", "Rate2", "Rate3", "Rate4".  This allowed him to create a button that when clicked gave a generic comment in the tweet box, after which the user could just click tweet give their feedback.  The next step is to create buttons, each with a different feedback comment that when clicked would make this text appear in the text box and ready to tweet.  
+Cole:  This scrum was one of Cole's finest.  After the standup meeting where lots of valuable insight was given by both parties.  Immediately after Cole began working on the rating system once again, attempting to get buttons with ratings instead of the text box.  Unfortunately, this turned out to still be a very challenging task and realizing his efforts would be better used elsewhere, Cole began working on the layout of the page, specifically on the spaces between text. Cole managed to make a very appealing site that anyone would find entertaining to use. 
 
-Josh: Leading the scrum meeting was only the start of Josh's productive class.  Firstly, Josh updated the burndown chart of the last scrum, ensuring that all progress in this sprint in terms of completion of user stories is well documented.  Following this, the photos of the standup and brainstorm were once again uploaded to the "Scrum 3" wiki page and objectives were written out.  Giving input on the rating system, Josh was able to endure that the development process remained useful and applicable to our final site.
+Josh: A staple of the beginning of scrum, the standup meeting of this scrum was just as productive as the last.  After this, Josh began working on updating the wiki not only for this scrum but ensuring that last scrum was correct and thorough.  After updating Scrum 4, Scrum 5 became the priority.  The wiki and burndown chart were both updated and insightful feedback was given to Cole to support him with the code.  For example, Josh gave feedback  on the page payout so hopefully make it the best looking it could be
