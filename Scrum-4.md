@@ -30,7 +30,9 @@ Objectives:
 Who Did What during this scrum?
 
 Cole: Rating system, only rate photos not tweets, nav bar 
+
 After giving his input during the daily standup meeting, Cole set out to work on the rating system.  The first thing he attempted to do was endure that you could only rate photos in your feed and not tweets.  He accomplished this by making the program check if a photo is posted and if so the user has the ability to click the rate button.  A pre-made tweet (That's so cool!) will then appear in the textbox so you can simply press submit to give your feedback.  Additionally, Cole worked on the aesthetics of the nav bar (red hover feature, spacing between buttons,...) however, didn't have time to get to the drop-down feature.
 
 Josh: Wiki, burndown chart
+
 In very similar fashion to previous scrums, the day began with a helpful standup meeting, outlining the objectives of the day.  Next, Josh began to read through our wiki from the previous period to ensure that all progress since last class would be well documented in this classes' wiki page.  Following this, the photos of the standup were added to our wiki.  Beyond his role of updating the wiki, Josh attempted to fulfill his role as product owner by giving his feedback on the rating system as well as making suggestions about the "About" page, although this will only be worked on after the rating system is working to the degree that we hope it will
