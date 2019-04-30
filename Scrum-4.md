@@ -16,7 +16,6 @@ Review Progress:
 Blocking Issues:
 
 - The rating system is turning out to be tougher than expected, holding up progress on other parts of the code
-- This is a main component of our proposed site and therefore warrants this extended time we are spending on it
 - When tweets are made a space is made above them as well, just makes the layout look a bit worse
 
 Objectives: 
