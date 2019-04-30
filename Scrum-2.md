@@ -33,7 +33,9 @@ Objectives:
 Who Did What during this scrum?
 
 Cole: Page layout, color scheme
+
 After our productive standup meeting, Cole tackled a tough task of completely editing the layout of our site.  He set out to accomplish this by moving the text box where tweets are typed to the right of the screen instead of the left where it was in the default code.  Although this created a blocking issue (mentioned above), Cole endured the pain and the end result was a very creative, unique page layout.  Additionally, Cole worked once again on the colour scheme and in the dying seconds of the period managed to create a very appealing red, white and black page.  
 
 Josh: Wiki, burndown chart, color scheme
+
 Performing his vital role as scrum master, Josh led the standup meeting of the scrum, a gateway into a very productive class.  After this discussion, Josh set out to begin updating our wiki beginning with the burndown chart, an update of our completed user stories.  Following this, he uploaded the photos of our standup meeting and brainstorm, listed all the progress made since the last scrum and detailed what was done in scrum 2.  As product owner, Josh also provided "big picture" input on Cole's proposals on the site.
