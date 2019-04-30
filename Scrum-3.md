@@ -28,8 +28,10 @@ Objectives:
 
 Who Did What during this scrum?
 
-Cole: Rating system (barebones)
+Cole: Rating system
+
 Needless to say, the standup meeting was productive and immediately after Cole attempted to tackle one of the most integral parts of our proposed site, the feedback/rating system on photos.  First, Cole created a number of functions titled "Rate1", "Rate2", "Rate3", "Rate4".  This allowed him to create a button that when clicked gave a generic comment in the tweet box, after which the user could just click tweet give their feedback.  The next step is to create buttons, each with a different feedback comment that when clicked would make this text appear in the text box and ready to tweet.  
 
 Josh: Wiki, burndown chart, rating system feedback
+
 Leading the scrum meeting was only the start of Josh's productive class.  Firstly, Josh updated the burndown chart of the last scrum, ensuring that all progress in this sprint in terms of completion of user stories is well documented.  Following this, the photos of the standup and brainstorm were once again uploaded to the "Scrum 3" wiki page and objectives were written out.  Giving input on the rating system, Josh was able to endure that the development process remained useful and applicable to our final site.
