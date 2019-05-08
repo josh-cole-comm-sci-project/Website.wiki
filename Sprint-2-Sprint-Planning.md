@@ -2,13 +2,15 @@
 
 ## Sprint backlog:
 
-#1: Post pictures
+#1: Likes
 
-#2: Color scheme and good page layout (well-spaced, animations,...)
+#2: Animations
 
 #3: Profile (info, photo...)
 
 #4: Sound effects
+
+#5: Rating system
 
 ## User stories:
 
