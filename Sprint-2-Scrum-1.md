@@ -9,16 +9,17 @@ Burndown chart update:
 
 Objectives: 
 
-- Assign tasks/jobs to each member of the group, detailing their potential duties throughout the project
-- Begin progress on the site, copy Mr.Hoel's code and begin to edit and understand it's components
-- Decide if we intend to use a presentation to portray information (efficient but a bit of extra work that we must allow for, as well as assign someone to work on it)
-- Create a burndown chart and share with other group members
+- Review tasks from the last sprint ensuring they are still appropriate (Assign tasks/jobs) 
+- Ensure that user stories are complete and appropriate (sprint planning completion)
+- Work on a floating nav-bar - will make the site more maneuverable 
+- Create a burndown chart for sprint 2 and share with other group members
 - Document the events during the scrum, take a photo of our standup meeting and our brainstorm
-- Test basic elements of site up to this point (photo upload, etc)
+- Splitting up messages with a border - Feed will be easier to follow
+- Automatically clear image posted from the button - Currently remains and could result in spamming of the same image
 
 Who Did What in this Scrum?
 
-Cole: Understanding Mr.Hoel's code, nav bar, sign in/out buttons
+Cole: Floating nav bar, Splitting messages, Clear image from submit button automatically
 
 After giving his useful input on the objectives in the scrum meeting, Cole immediately set to work on the site by first copying Mr.Hoel's code and beginning to edit and understand key elements.  Trying to fulfill some of our user stories, the first thing Cole added to the site was a navigation bar at the top of the page, improving the user experience with an aesthetically pleasing bar containing the "Sign In" and "Sign Out" buttons.  Additionally, Code began to work on the color scheme of the page and also attempted to improve the navigation bar with a drop-down menu.
 
