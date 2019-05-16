@@ -1,5 +1,5 @@
 Photo of standup: 
-
+![](https://i.postimg.cc/JnFgz13W/IMG-1711.jpg)
 
 Photo of whiteboard brainstorm:
 ![](https://i.postimg.cc/Pr0dBHyj/IMG-1693.jpg)
