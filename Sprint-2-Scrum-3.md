@@ -2,7 +2,7 @@ Photo of standup:
 ![](https://i.postimg.cc/yYyMFzs0/IMG-1710.jpg)
 
 Photo of whiteboard brainstorm:
-![](https://i.postimg.cc/vZ8phSZk/IMG-1708.jpg)
+![](https://i.postimg.cc/YS5n5Xtp/IMG-1713.jpg)
 
 Burndown chart update:
 
