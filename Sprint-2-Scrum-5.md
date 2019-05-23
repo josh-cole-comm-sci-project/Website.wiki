@@ -1,8 +1,8 @@
-Photo of standup: 
-![](https://i.postimg.cc/yYyMFzs0/IMG-1710.jpg)
+Photo of standup (Cole was self-conscious of his hair): 
+![](https://i.postimg.cc/6qs8jtds/IMG-1733.jpg)
 
 Photo of whiteboard brainstorm:
-![](https://i.postimg.cc/YS5n5Xtp/IMG-1713.jpg)
+![](https://i.postimg.cc/t4g4zYLZ/IMG-1732.jpg)
 
 Burndown chart update:
 
