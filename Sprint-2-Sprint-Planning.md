@@ -24,8 +24,6 @@
 
 #4: As a young child with a short attention span, I want bright colours and cool animations in order to keep this website interesting for longer periods of time, allowing me to spend more enjoyable time on this page.  Simple ideas like colours that “pop”, interesting effects such as when you hover over an object or disappearing content, and a vibrant background image will make me want to spend more time on this page
 
-#5: As a bored child, I need audio like sound effects so that my experience using the site will be more enjoyable.  These short sound effects could be very simple such as a sound when I post an image to my page or when someone likes or comments on my post, just to keep me a little more invested in the page
-
 ##New for this sprint:
 
 #1: As someone with no cellular data I want to be able to catch up on all the content that I missed with an accurate timestamp of when each post was made so I can stay in the loop of what's going on with my friends even if I'm not always on my phone
