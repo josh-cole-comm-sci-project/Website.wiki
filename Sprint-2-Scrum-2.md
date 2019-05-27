@@ -5,7 +5,7 @@ Photo of whiteboard brainstorm:
 ![](https://i.postimg.cc/Pr0dBHyj/IMG-1693.jpg)
 
 Burndown chart update:
-
+![](https://i.postimg.cc/tTjrbjMK/Screen-Shot-2019-05-27-at-11-15-46-AM.png)
 
 Blocking Issues:
 
