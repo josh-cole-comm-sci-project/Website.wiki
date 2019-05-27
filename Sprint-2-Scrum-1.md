@@ -5,7 +5,7 @@ Photo of whiteboard brainstorm:
 ![](https://i.postimg.cc/pdt3jmJ9/IMG-1681.jpg)
 
 Burndown chart update:
-
+![](https://i.postimg.cc/LsBtzZxW/Screen-Shot-2019-05-27-at-11-16-41-AM.png)
 
 Objectives: 
 
